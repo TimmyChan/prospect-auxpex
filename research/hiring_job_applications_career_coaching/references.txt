@@ -1,0 +1,29 @@
+References (all sources cited in synthesis.txt)
+
+1. Textkernel / Sovren parser output – Resume parser field descriptions, skill taxonomy, evidence tags (whereFound, totalMonths, lastUsed). https://developer.textkernel.com/tx-platform/v9/resume-parser/overview/parser-output/
+
+2. ResumeJSON – "How to extract information from a resume: every field, and how". Section‑splitting regexes, skill‑extraction workflow. https://resumejson.tiraisoft.com/blog/extract-information-from-resume
+
+3. Resulex (pypi) – Skill extraction package with confidence scoring, occupation profile mapping, relevance rubric. https://pypi.org/project/resulex/
+
+4. Talentsync AI – Skill extraction pipeline (deterministic regex + optional LLM filtered through controlled vocabulary). https://github.com/meghnatomar17/talentsync-ai-resume-screening-platform/blob/main/preprocessing/skill_extraction_pipeline.py
+
+5. CareerOneStop – "Identify transferable skills" guide with people/data/things categories and check‑list. https://www.careeronestop.org/JobSearch/Resumes/ResumeGuide/TopResumeStrategies/identify-transferable-skills.aspx
+
+6. Monster – "How to Identify Transferable Skills for a Resume". Step‑by‑step workflow using job ads, O*NET, and a skills‑accord chart. https://www.monster.com/career-advice/resume/transferable-skills-on-resume
+
+7. Coursera – "Transferable skills" overview article describing technical vs workplace transferable skills. https://www.coursera.org/articles/transferable-skills
+
+8. MIT Sloan School of Management – "3 Ways Career Changers Can Use ChatGPT to Identify and Convey Transferable Skills on a Resume". Four prompts for target‑role skills, mapping, keywords, and bullet creation. https://cdo.mit.edu/blog/2025/09/14/3-ways-career-changers-can-use-chatgpt-to-identify-and-convey-transferable-skills-on-a-resume/
+
+9. Princeton Career Services – Resume Guide PDF with ACE worksheet and transferable‑skill checklist. https://careerdevelopment.princeton.edu/sites/g/files/toruqf1041/files/documents/Resume_Guide.pdf
+
+10. Wilson College – "Entry‑Level Resume Guide" PDF emphasizing ACE bullet format and transferable skills. https://www.wilson.edu/sites/default/files/uploaded/Entry-Level-Resume-Guide.pdf
+
+11. University of Florida Career Resource – "Transferable Skills Guide" PDF with action‑verb lists and bullet‑point formula. https://career.ufl.edu/wp-content/uploads/2023/12/Transferrable-Skills-Guide.pdf
+
+12. Richard N. Bolles – *What Color Is Your Parachute?* (original source of the people/data/things skill categories). Conceptual reference; not a URL but the foundational career‑coach model referenced throughout.
+
+13. O*NET OnLine – Skills search tool to map skills to occupations and industries. https://www.onetonline.org/
+
+14. Internal literature‑review notes – Consolidated extraction‑skills, transferable‑skills, and interview‑question artifacts produced for this project (research/hiring_job_applications_career_coaching/).

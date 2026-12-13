@@ -1,0 +1,50 @@
+URLs to review (chronological order of discovery)
+
+1. Textkernel / Sovren parser output
+   https://developer.textkernel.com/tx-platform/v9/resume-parser/overview/parser-output/
+
+2. ResumeJSON extraction guide
+   https://resumejson.tiraisoft.com/blog/extract-information-from-resume
+
+3. Resulex skill extraction (pypi)
+   https://pypi.org/project/resulex/
+
+4. Talentsync AI skill‑extraction pipeline (GitHub)
+   https://github.com/meghnatomar17/talentsync-ai-resume-screening-platform/blob/main/preprocessing/skill_extraction_pipeline.py
+
+5. CareerOneStop – identify transferable skills
+   https://www.careeronestop.org/JobSearch/Resumes/ResumeGuide/TopResumeStrategies/identify-transferable-skills.aspx
+
+6. Monster – transferable skills on resume
+   https://www.monster.com/career-advice/resume/transferable-skills-on-resume
+
+7. Coursera – transferable skills overview
+   https://www.coursera.org/articles/transferable-skills
+
+8. MIT Sloan – 3 ways career changers can use ChatGPT
+   https://cdo.mit.edu/blog/2025/09/14/3-ways-career-changers-can-use-chatgpt-to-identify-and-convey-transferable-skills-on-a-resume/
+
+9. Princeton resume guide (worksheet)
+   https://careerdevelopment.princeton.edu/sites/g/files/toruqf1041/files/documents/Resume_Guide.pdf
+
+10. Wilson University entry‑level resume guide
+    https://www.wilson.edu/sites/default/files/uploaded/Entry-Level-Resume-Guide.pdf
+
+11. UF Transferable Skills Guide (PDF)
+    https://career.ufl.edu/wp-content/uploads/2023/12/Transferrable-Skills-Guide.pdf
+
+12. Richard N. Bolles – What Color Is Your Parachute? (conceptual source for people/data/things categories)
+    (Conceptual – not a URL, but the source of the two‑category model used in the taxonomy.)
+
+13. O*NET OnLine – skills search
+    https://www.onetonline.org/
+
+14. Interview question compilation (compiled by this review)
+    (internal – no external URL)
+
+Notes:
+- Items 1‑4 are technical resume‑parser docs; read to understand skill‑extraction mechanics.
+- Items 5‑11 are career‑coach / transferable‑skill guides; read for categories, worksheets, and prompt examples.
+- Item 12 is the original conceptual source; may be referenced for category definitions.
+- Item 13 (O*NET) can be used to map skills to industries.
+- Item 14 is the original output of this review; no need to read externally.

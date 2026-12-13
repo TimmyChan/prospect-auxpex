@@ -1,0 +1,74 @@
+Inferred transferable skills – categories, check‑lists and workflows
+====================================================================
+
+Two‑category model (Richard N. Bolles, *What Color Is Your Parachute?*)
+---------------------------------------------------------------
+- **People** – communicating, teaching, coaching, supervising, negotiating, persuading.
+- **Data** – record keeping, researching, translating, compiling, analyzing, evaluating.
+- **Things** – operating computers/equipment, assembling, repairing, budgeting, scheduling.
+
+Common transferable‑skill lists ( extracted from the web search results )  
+
+| Category | Skills (examples) |
+|----------|-------------------|
+| **Communication** | Writing, speaking, listening, using communication tools (email, Slack), presenting, summarising |
+| **Critical thinking** | Analysis, problem‑solving, strategic planning, decision‑making, interpreting data |
+| **Self‑management** | Time management, organisation, motivation, reliability, responsibility |
+| **Interpersonal** | Diplomacy, support, assertiveness, teamwork, conflict resolution |
+| **Leadership** | Delegating, managing change, hiring, supervising, directing a crisis |
+| **Adaptability** | Learning quickly, adjusting to new processes, flexibility |
+| **Problem solving** | Identifying root causes, devising solutions, testing, evaluating outcomes |
+| **Persuasion** | Influencing, negotiating, motivating, selling an idea |
+| **Teamwork** | Collaborating, coordinating group effort, facilitating discussions |
+| **Time Management** | Planning, prioritising, scheduling, meeting deadlines |
+| **Attention to detail** | Accuracy, quality check, proofreading |
+| **Research** | Gathering information, analysing sources, synthesising findings |
+| **Budgeting/Financial** | Budgeting, cost analysis, fundraising, resource allocation |
+| **Technical (transferable)** | Using software platforms, data analysis (Excel, SQL), basic coding, system operation |
+| **Counselling/Coaching** | Advising, mentoring, guiding others |
+
+Worksheet template (from Princeton Career Development & Wilson Edu)
+---------------------------------------------------------------
+Step 1 – Checklist: place a tick next to every skill you feel you possess, across all settings (jobs, courses, volunteering, projects). Then circle your top 10.
+
+Step 2 – For each of the top 10, note the place(s) where you demonstrated the skill (employment, course project, extracurricular, etc.).
+
+Step 3 – Write an accomplishment statement using the ACE formula:
+- **Action verb** (e.g., "Spearheaded", "Co‑authored", "Reduced")
+- **Context** (brief quantitative/qualitative description)
+- **End Result** (outcome, metric, impact)
+
+ChatGPT prompts for career‑changers (MIT Sloan, 2025‑09‑14)
+----------------------------------------------------------
+1. **Identify target‑role skills**
+   ```
+   What are the top 10 skills hiring managers look for in a post‑MBA Product Management role?
+   ```
+2. **Map past experience to transferable skills**
+   ```
+   What transferable skills do I have that I should emphasize on my resume? I am an MBA student, prior work in project management, economic consulting, healthcare. Target: Product Manager at Google.
+   ```
+3. **Keyword generation**
+   ```
+   List 20 technical‑skill keywords I should include on my resume for quantitative research roles at hedge funds.
+   ```
+4. **Bullet‑point creation**
+   ```
+   Create three impactful bullet points for the transferable skill "stakeholder management" based on my experience coordinating cross‑functional teams.
+   ```
+
+Evidence vs interpretation
+--------------------------
+- The Bolles two‑category model and the large lists above are **evidence‑based taxonomies** derived from thousands of job postings and career‑coach experience.
+- Which of those skills apply to a particular individual is **interpretive**; it depends on the person's actual experiences. The worksheet mitigates this by requiring concrete examples.
+- Uncertainty: some skills (e.g., "Microsoft Office") are so generic they may be excluded or labelled "basic tech" rather than a distinctive transferable skill.
+
+Sources consulted (URLs)
+------------------------
+- CareerOneStop transferable‑skill guide: https://www.careeronestop.org/JobSearch/Resumes/ResumeGuide/TopResumeStrategies/identify-transferable-skills.aspx
+- Monster transferable‑skill article: https://www.monster.com/career-advice/resume/transferable-skills-on-resume
+- Coursera overview: https://www.coursera.org/articles/transferable-skills
+- MIT Sloan ChatGPT prompts: https://cdo.mit.edu/blog/2025/09/14/3-ways-career-changers-can-use-chatgpt-to-identify-and-convey-transferable-skills-on-a-resume/
+- Princeton resume guide (worksheet): https://careerdevelopment.princeton.edu/sites/g/files/toruqf1041/files/documents/Resume_Guide.pdf
+- Wilson University guide: https://www.wilson.edu/sites/default/files/uploaded/Entry-Level-Resume-Guide.pdf
+- UF Transferable Skills Guide: https://career.ufl.edu/wp-content/uploads/2023/12/Transferrable-Skills-Guide.pdf

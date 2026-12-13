@@ -1,0 +1,12 @@
+Comprehensive search checklist for hiring, job applications, and career coaching:
+
+- [ ] Create topic folder research/hiring_job_applications_career_coaching/
+- [ ] Draft initial checklist (done)
+- [ ] Search literature on extracting skills from role history resumes
+- [ ] Search literature on inferred transferable skills
+- [ ] Search literature on interview techniques to uncover skills for career coaching
+- [ ] Search literature on creative/expansive job application strategies
+- [ ] Record every search in searched.txt with timestamps
+- [ ] Add relevant sources to to_read.txt
+- [ ] Read and annotate sources, mark as read in notes
+- [ ] Synthesize findings into synthesis.txt with references.txt

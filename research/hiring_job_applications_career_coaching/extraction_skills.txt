@@ -1,0 +1,49 @@
+Extracting skills from a role‑history resume
+============================================
+
+Key methods (from parser output, ResumeJSON, Resulex, etc.):
+
+1. **Section‑based parsing**
+   - Identify headings: "Work Experience", "Professional Experience", "Employment History".
+   - Split the document into sections; each job entry contains company, title, date range, bullets.
+   - Example heading regexes: `work|professional.*experience|employment.*history|career history`.
+
+2. **Date‑range detection**
+   - Use a regex for date patterns: `((jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+)?(\d{4})\s*[-to]+\s*((jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+)?(\d{4}|present|current|now)`.
+   - Locate each job block by finding a date line; then collect the preceding lines as the job header (title + company).
+
+3. **Skill identification within each job**
+   - **Keyword lists / controlled vocabularies** (e.g., ESCO, O*NET) – match phrases against a curated taxonomy.
+   - **Regex lists** for common technical skills (programming languages, tools, certifications).
+   - **LLM‑assisted extraction** (optional, filtered through the controlled vocabulary) – send job bullets to an LLM and keep only those that map to known skills.
+   - **Evidence tags** reported by parsers: `whereFound` (e.g., "Found in WORK HISTORY; POS-1"), `totalMonths`, `lastUsed`.
+
+4. **Relevance scoring (3/2/1)**
+   - 3 = core skill central to role, repeatedly used.
+   - 2 = frequently used, important but not primary.
+   - 1 = occasional, supporting skill.
+   - 0 = not used (omit).
+
+5. **Aggregating total experience per skill**
+   - Compute duration per role from start/end dates.
+   - Sum durations for each skill, avoiding double‑counting overlapping calendar months.
+   - If dates are incomplete, use placeholders rather than guessing.
+
+6. **Output format (example from resulex)**
+   - Per‑job list: `SkillName (3)` / `SkillName (2)` / `SkillName (1)` sorted by relevance.
+   - Total years per skill with a skill‑type/category (Adaptation, Communication, Hard Skill, Leadership, Persuasion, Problem Solving, Soft Skill, Teamwork, Time Management).
+
+---
+Evidence vs interpretation
+-------------------------
+- The parser output provides objective `whereFound` and `totalMonths` counts – these are evidence.
+- Deciding whether a skill is "core" (score 3) involves interpretation; different taxonomies may weight the same phrase differently.
+- Uncertainty arises when dates are vague or when a skill appears in a generic context (e.g., "Microsoft Office") – may need manual review.
+
+---
+Sources consulted (URLs)
+------------------------
+- Textkernel / Sovren parser output: https://developer.textkernel.com/tx-platform/v9/resume-parser/overview/parser-output/
+- ResumeJSON extraction guide: https://resumejson.tiraisoft.com/blog/extract-information-from-resume
+- Resulex skill extraction: https://pypi.org/project/resulex/
+- LLM‑filtered pipeline (Talentsync AI): https://github.com/meghnatomar17/talentsync-ai-resume-screening-platform/blob/main/preprocessing/skill_extraction_pipeline.py

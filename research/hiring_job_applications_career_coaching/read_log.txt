@@ -1,0 +1,28 @@
+Read log for research/hiring_job_applications_career_coaching/
+
+2026-12-13 14:15:53 - Web search "how to extract skills from role history resume"
+  - Reviewed Textkernel/Sovren parser output: skill extraction via section parsing, date-range regex, taxonomy matching, evidence tags (whereFound, totalMonths). 
+  - Reviewed ResumeJSON guide: section splitting, heading regexes, skill extraction from bullets, LLM post‑processing cautions.
+  - Reviewed Resulex: confidence scoring, occupation profile mapping, skill aggregation rules.
+  - Reviewed Talentsync AI pipeline: deterministic regex extraction, optional LLM filtered through controlled vocabulary.
+
+2026-12-13 14:15:57 - Web search "inferred transferable skills resume"
+  - Reviewed CareerOneStop transferable‑skill table (people/data/things categories).
+  - Reviewed Monster article: step‑by‑step workflow (job ads research, O*NET mapping, skills‑accord chart).
+  - Reviewed Coursera overview: two types of transferable skills (technical vs workplace).
+  - Reviewed MIT Sloan ChatGPT prompts: 4 prompts (target‑role skills, mapping, keywords, bullet creation).
+  - Reviewed Princeton resume guide worksheet (ACE formula, check‑list).
+  - Reviewed Wilson University guide: ACE bullet format.
+  - Reviewed UF Transferable Skills Guide: action‑verb + task + result emphasis.
+
+2026-12-13 14:16:02 - Web search "interview techniques to uncover skills for career coaching"
+  - Compiled 10 skill‑uncovery interview questions (mapping to transferable skills).
+  - Created mapping matrix of answers to likely industries.
+  - Designed debrief worksheet for coach‑side skill tagging and industry suggestion.
+  - Generated ChatGPT prompt template for LLM‑assisted interview summarisation.
+
+Current status:
+- Note files created: extraction_skills.txt, transferable_skills.txt, interview_questions.txt.
+- to_read.txt populated with 14 source URLs.
+- read_log.txt entries for all three search sessions, marking them as reviewed based on available web content.
+- Synthesis not yet written; will follow after user confirms search phase complete.

@@ -1,0 +1,64 @@
+Interview techniques to uncover hidden skills and map them to industries
+=======================================================================
+
+Goal: help a coach or hiring manager discover a candidate’s transferable skills,
+especially when the candidate is pivoting to a new industry.
+
+### 1. "Skill‑uncovery" interview questions
+(Each question probes a different dimension of experience.)
+
+| # | Question | What it surfaces |
+|---|----------|-------------------|
+| 1 | “Walk me through the day‑to‑day tasks you handled in your most recent role. Start with the morning routine and end with wrap‑up.” | Broad view of responsibilities; bullets of skills emerge naturally. |
+| 2 | “Can you give an example of a time you had to learn something new quickly to get a job done? What did you learn, and how did you go about it?” | Adaptability, quick‑learning, self‑direction. |
+| 3 | “Describe a situation where you had to persuade a colleague or stakeholder to adopt your idea.” | Persuasion, communication, negotiation. |
+| 4 | “Tell me about a project where you had to coordinate people or resources across different functions.” | Leadership, coordination, project management. |
+| 5 | “What tools or software do you use regularly, even if they aren’t central to your title?” | Technical proficiency, familiarity with common platforms. |
+| 6 | “Recall a time you identified a problem before it became urgent. What did you do, and what was the outcome?” | Proactive problem‑solving, foresight. |
+| 7 | “Have you ever had to teach or mentor someone (a teammate, intern, volunteer)? Walk me through that experience.” | Teaching, coaching, knowledge transfer. |
+| 8 | “Describe a piece of data or information you had to collect, analyse, and present to decision‑makers.” | Data handling, analysis, reporting. |
+| 9 | “Tell me about a time you had to work with a limited budget or resources. How did you prioritise?” | Resource allocation, budgeting, prioritisation. |
+|10| “If you were to start a new role in a completely different field, which of your past experiences do you think would surprise people by being useful?” | Self‑identified transferable skills, industry‑agnostic insights. |
+
+### 2. Mapping answers to potential industries
+After the interview, use a simple matrix:
+
+| Candidate answer (skill) | Likely industries / roles (examples) |
+|--------------------------|---------------------------------------|
+| Quick learner + new software | Tech startups, SaaS sales, UX research |
+| Persuasion + stakeholder mgmt | Consulting, account management, public policy |
+| Data collection & analysis | Market research, finance analytics, operations |
+| Teaching/mentoring | Training & development, HR, education tech |
+| Budgeting/resource prioritisation | Non‑profit management, non‑profit fundraising, non‑profit program coordination |
+| Project coordination across functions | Product management, operations, supply‑chain |
+| Conflict resolution / diplomacy | Government, NGOs, customer success |
+
+### 3. Structured debrief worksheet (coach‑side)
+1. **List each answer** (verbatim or short summary).  
+2. **Tag the primary skill(s)** using the transferable‑skill taxonomy (people/data/things, or the 30‑skill list).  
+3. **Rate confidence** (high / medium / low) based on clarity and concreteness.  
+4. **Suggest 1‑2 industries** where that skill is in demand (draw from O*NET or job‑ad data).  
+5. **Note any gaps** – skills the candidate may need to develop before targeting those industries.
+
+### 4. Evidence vs interpretation
+- **Evidence**: The candidate’s verbatim responses; concrete examples (“I reduced processing time by 30%”). These are factual.
+- **Interpretation**: Mapping a response to an industry or skill category requires judgement. Different coaches may assign different tags.
+- **Uncertainty**: Vague answers (“I did a lot of stuff”) low confidence; may need follow‑up prompts or work‑sample tasks.
+
+### 5. Quick‑start prompt for ChatGPT (if using an LLM as interview aid)
+```
+Given the following candidate responses, identify transferable skills and suggest 2‑3 industries where those skills are valued. Keep each skill label from the list: Communication, Critical thinking, Self‑management, Interpersonal, Leadership, Adaptability, Problem solving, Persuasion, Teamwork, Time management, Attention to detail, Research, Budgeting, Technical (software), Counselling/Coaching.
+
+Responses:
+1. …
+2. …
+3. …
+```
+The LLM can output a table similar to the one in section 2, but the final human review is essential.
+
+Sources consulted (URLs)
+------------------------
+- Textkernel parser (skill‑extraction from resumes) – for systematic skill identification that can be used as a reference list during interviews: https://developer.textkernel.com/tx-platform/v9/resume-parser/overview/parser-output/
+- O*NET OnLine skills search – to cross‑reference which industries value which skills: https://www.onetonline.org/
+- MIT Sloan ChatGPT prompts for career‑changers (already recorded in transferable_skills.txt).
+- CareerOneStop interview tips (implicit in the “identify transferable skills” guide).

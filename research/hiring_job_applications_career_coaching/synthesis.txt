@@ -1,0 +1,68 @@
+Synthesized evidence‑based answer to the three sub‑questions
+============================================================
+
+### 1. How to pick out skills from a role‑history resume
+**Evidence (deterministic methods)**
+- **Section‑based parsing** – Identify the "Work Experience" (or equivalent) heading with regexes such as `work|professional.*experience|employment.*history|career history`.  Split the resume into sections; each job block contains company, title, date range, and bullet‑point duties.
+- **Date‑range detection** – Use a regex for patterns like `((jan|feb|…|dec)[a-z]*\.?\s+)?(\d{4})\s*[-to]+\s*((jan|feb|…|dec)[a-z]*\.?\s+)?(\d{4}|present|current|now)`.  Locating a date line marks the start of a job entry; preceding lines give the title/company header.
+- **Skill identification within each job** –
+  * Controlled vocabularies / taxonomies (ESCO, O*NET) – match extracted phrases against a curated skill list.
+  * Regex lists for common technical skills (programming languages, tools, certifications).
+  * Optional LLM‑assisted extraction (e.g., Gemini) that is **filtered** through the controlled vocabulary so only known skills are kept.
+  * Parsers such as Textkernel/Sovren report evidence tags: `whereFound` (e.g., "Found in WORK HISTORY; POS-1"), `totalMonths`, `lastUsed`.
+- **Relevance scoring (3/2/1)** –
+  * 3 = core skill central to the role, repeatedly used.
+  * 2 = frequently used, important but not primary.
+  * 1 = occasional, supporting skill.
+  * 0 = not used (omitted).
+- **Aggregating total experience per skill** – Compute duration per role from start/end dates; sum durations for each skill while avoiding double‑counting overlapping calendar months.  If dates are incomplete, use placeholders rather than guessing.
+- **Output format (example from Resulex)** – Per‑job list `SkillName (3) / (2) / (1)` sorted by relevance; total years per skill with a skill‑type/category (Adaptation, Communication, Hard Skill, Leadership, Persuasion, Problem Solving, Soft Skill, Teamwork, Time Management).
+
+**Interpretation**
+- The parser output provides objective evidence (`whereFound`, `totalMonths`).  Deciding whether a skill is “core” (score 3) involves judgement; different taxonomies may weight the same phrase differently.
+- Uncertainty arises when dates are vague or a skill appears in a generic context (e.g., “Microsoft Office”).  Manual review is often required to disambiguate.
+
+**Uncertainty**
+- Resumes with two‑column layouts, non‑standard headings, or scanned images can break automated splitting, leading to missed or mis‑assigned skills.
+- LLM‑suggested skills may introduce noise; post‑processing against a curated taxonomy is essential.
+
+---
+
+### 2. Inferred transferable skills and how to categorise them
+**Evidence (taxonomy‑based categories)**
+- **Bolles two‑category model** – *People* (communicating, teaching, coaching, supervising, negotiating, persuading) and *Data* (record keeping, researching, translating, compiling, analyzing, evaluating) and *Things* (operating computers/equipment, assembling, repairing, budgeting, scheduling).  This model originates from decades of career‑coach practice and is reflected in many guidebooks.
+- **Expanded 30‑skill list** (derived from CareerOneStop, Monster, Coursera, UF guide) covering Communication, Critical thinking, Self‑management, Interpersonal, Leadership, Adaptability, Problem solving, Persuasion, Teamwork, Time management, Attention to detail, Research, Budgeting, Technical (software), Counselling/Coaching, etc.
+- **Worksheet template** (Princeton, Wilson) – Step 1: tick a checklist of skills across all settings; Step 2: note where each skill was demonstrated; Step 3: write ACE (Action‑verb, Context, End‑Result) bullet points.
+
+**Interpretation**
+- Which of the 30+ skills apply to a given individual is **interpretive**; it depends on the person’s actual experiences.  The worksheet mitigates subjectivity by requiring concrete examples (place of demonstration, quantifiable result).
+- Some skills (e.g., “Microsoft Office”) are so generic they may be excluded or labelled “basic tech” rather than a distinctive transferable skill.
+
+**Uncertainty**
+- Individual self‑assessment bias – people may over‑ or under‑estimate their proficiency.
+- Context‑dependency – a skill such as “budgeting” may be transferable in non‑profit management but not in software engineering without additional domain knowledge.
+
+---
+
+### 3. Interview techniques to uncover hidden skills and map them to industries
+**Evidence (interview question set and mapping matrix)**
+- **Ten “skill‑uncovery” questions** (see interview_questions.txt) that probe day‑to‑day tasks, quick learning, persuasion, cross‑functional coordination, tool usage, proactive problem‑finding, teaching/mentoring, data collection/analysis, budgeting under constraints, and imagined cross‑field usefulness.
+- **Answer‑to‑industry matrix** – each question maps to likely industries/roles (e.g., quick‑learner + new software → tech startups, SaaS sales; persuasion + stakeholder mgmt → consulting, account management; data collection & analysis → market research, finance analytics; teaching/mentoring → training, HR, ed‑tech; budgeting → non‑profit program coordination; project coordination → product management, operations).
+- **Coach‑side debrief worksheet** – list each answer, tag primary transferable skill(s) using the 30‑skill taxonomy, rate confidence (high/medium/low), suggest 1‑2 industries where the skill is in demand (using O*NET or job‑ad data), note any skill gaps.
+- **LLM‑assisted prompt template** (see interview_questions.txt) that, given candidate responses, outputs a table of transferable skills (drawn from the taxonomy) and 2‑3 suggested industries; human review is required to validate.
+
+**Interpretation**
+- The verbatim answers are **evidence**; mapping those answers to industries or skill categories requires professional judgement.  Different coaches may assign different tags, which is why confidence ratings are recommended.
+- Vague answers (“I did a lot of stuff”) receive low confidence and may need follow‑up prompts or work‑sample tasks.
+
+**Uncertainty**
+- Reliance on the candidate’s ability to articulate past experiences; some may lack reflective language.
+- Industry mappings are based on general labour‑market data (O*NET) and may not capture niche or emerging sectors.
+
+---
+**Overall takeaway**
+- **Skill extraction** from a role‑history resume is most reliable when it combines deterministic section‑parsing, date‑range detection, and taxonomy‑matched keyword lists, optionally filtered by an LLM.
+- **Transferable skills** are best uncovered through a structured checklist + ACE worksheet, supplemented by targeted interview questions that surface concrete examples.
+- **Industry mapping** follows naturally: tag each extracted/identified skill, consult O*NET/job‑ad data, and suggest 1‑2 viable career paths.  The process is iterative – candidates may need to add missing skills (e.g., a short course) before applying creatively across fields.
+
+**References** – see `references.txt` for the full citation list.
